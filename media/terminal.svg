@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" role="img" aria-label="Terminal showing Raj Gehlot's role, focus, stack and LeetCode rating">
+  <style>.c{animation:b 1.1s steps(2) infinite}@keyframes b{50%{opacity:0}}</style>
+  <rect width="900" height="270" rx="12" fill="#0b1220" stroke="#22384f" stroke-width="2"/>
+  <path d="M1 40H899" stroke="#22384f"/>
+  <circle cx="24" cy="21" r="6" fill="#f87171"/><circle cx="44" cy="21" r="6" fill="#fbbf24"/><circle cx="64" cy="21" r="6" fill="#34d399"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="18">
+    <text x="28" y="74" fill="#34d399">$ <tspan fill="#f8fafc">cat raj.yml</tspan></text>
+    <g fill="#fbbf24"><text x="28" y="106">role:</text><text x="28" y="134">focus:</text><text x="28" y="162">stack:</text><text x="28" y="190">leetcode:</text><text x="28" y="218">based_in:</text></g>
+    <g fill="#cbd5e1"><text x="150" y="106">Software Engineer and AI Automation Intern, RBP Finivis</text><text x="150" y="134">RAG, AI agents, LLM evaluation, backend APIs</text><text x="150" y="162">Python, FastAPI, Node.js, PostgreSQL, Qdrant, AWS</text><text x="150" y="190">Knight, peak 1855+, 1,500+ problems across platforms</text><text x="150" y="218">Jaipur, India</text></g>
+    <text x="28" y="250" fill="#34d399">$</text><rect class="c" x="48" y="235" width="10" height="19" fill="#34d399"/>
+  </g>
+</svg>
