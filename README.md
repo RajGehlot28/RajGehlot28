@@ -34,10 +34,22 @@ I build production REST APIs, and I build and deploy RAG and agentic AI systems 
 
 A RAG platform that answers only from documents each user's role can access.
 
-- Multi-part question accuracy went from 50.0% to **77.8%** with hybrid search and reranking
-- Scored **91.9%** on an 80-question benchmark (LLM-judged), with 0 leaks on 12 restricted-access questions
+<img src="./media/results.svg" width="100%" alt="Multi-part question accuracy 77.8%, up from 50.0%. Full document retrieval 98.3%, up from 91.7%. Score of 91.9% on an 80-question benchmark, LLM-judged. 0 leaks on 12 restricted-access questions.">
+
+- Uses hybrid BM25 + vector search, RRF and cross-encoder reranking
 - Traced with OpenTelemetry and Langfuse, with 3 LLM-as-a-judge evals
 - Defended against prompt injection with input screening, document fencing and output leak checks
+
+**Same question, different access:** "What is the base salary of a Vice President?"
+
+<table>
+<tr>
+<td width="50%" align="center"><b>Employee: no answer</b><br><br><a href="https://enterprise-rag-system.duckdns.org"><img src="https://raw.githubusercontent.com/RajGehlot28/CompanyKnowledgeSystem/main/docs/images/employee.png" alt="The employee is told no relevant information was found"></a></td>
+<td width="50%" align="center"><b>Admin: answer with source</b><br><br><a href="https://enterprise-rag-system.duckdns.org"><img src="https://raw.githubusercontent.com/RajGehlot28/CompanyKnowledgeSystem/main/docs/images/admin.png" alt="The admin gets the salary range with its source"></a></td>
+</tr>
+</table>
+
+### More projects
 
 <table>
 <tr>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" role="img" aria-label="Results of the Enterprise Knowledge Platform">
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="1" y="1" width="286" height="168" rx="12" fill="#0b1220" stroke="#22384f" stroke-width="2"/>
+    <rect x="122" y="22" width="44" height="4" rx="2" fill="#34d399"/>
+    <text x="144" y="82" font-size="50" font-weight="700" fill="#34d399">77.8%</text>
+    <text x="144" y="116" font-size="21" fill="#f8fafc">multi-part accuracy</text>
+    <text x="144" y="145" font-size="18" fill="#94a3b8">up from 50.0%</text>
+    <rect x="305" y="1" width="286" height="168" rx="12" fill="#0b1220" stroke="#22384f" stroke-width="2"/>
+    <rect x="426" y="22" width="44" height="4" rx="2" fill="#34d399"/>
+    <text x="448" y="82" font-size="50" font-weight="700" fill="#34d399">98.3%</text>
+    <text x="448" y="116" font-size="21" fill="#f8fafc">full document retrieval</text>
+    <text x="448" y="145" font-size="18" fill="#94a3b8">up from 91.7%</text>
+    <rect x="609" y="1" width="286" height="168" rx="12" fill="#0b1220" stroke="#22384f" stroke-width="2"/>
+    <rect x="730" y="22" width="44" height="4" rx="2" fill="#fbbf24"/>
+    <text x="752" y="82" font-size="50" font-weight="700" fill="#fbbf24">91.9%</text>
+    <text x="752" y="116" font-size="21" fill="#f8fafc">benchmark score</text>
+    <text x="752" y="145" font-size="18" fill="#94a3b8">80 questions, LLM-judged</text>
+    <rect x="913" y="1" width="286" height="168" rx="12" fill="#0b1220" stroke="#22384f" stroke-width="2"/>
+    <rect x="1034" y="22" width="44" height="4" rx="2" fill="#fbbf24"/>
+    <text x="1056" y="82" font-size="50" font-weight="700" fill="#fbbf24">0</text>
+    <text x="1056" y="116" font-size="21" fill="#f8fafc">access leaks</text>
+    <text x="1056" y="145" font-size="18" fill="#94a3b8">on 12 restricted questions</text>
+  </g>
+</svg>
