@@ -58,15 +58,15 @@ A RAG platform that answers only from documents each user's role can access.
 ### [Research X](https://github.com/RajGehlot28/Research_X)
 `LangGraph` `Gemini` `Streamlit`
 
-Five agents plan, search, check and write a report with citations. A critic agent rejects claims the sources don't support.
+Five agents plan, search, check and write a report with citations. A critic agent rejects claims with weak evidence.
 
 </td>
 <td width="33%" valign="top">
 
 ### [Agent X](https://github.com/RajGehlot28/Agent_X)
-`LangGraph` `MCP` `Streamlit`
+`LangChain` `MCP` `Streamlit`
 
-An agent that posts, searches and replies on X/Twitter. It pauses for human approval before it changes anything.
+An agent that posts, searches and replies on X/Twitter. It asks for human approval before every action.
 
 </td>
 <td width="33%" valign="top">
@@ -74,7 +74,7 @@ An agent that posts, searches and replies on X/Twitter. It pauses for human appr
 ### [OmniQuery](https://github.com/RajGehlot28/OmniQuery)
 `FastAPI` `Qdrant` `Text-to-SQL`
 
-Answers questions across databases and documents. Batch uploads made vector ingestion 23x faster.
+Answers questions from databases and documents. It falls back to web search when the documents aren't relevant.
 
 </td>
 </tr>
